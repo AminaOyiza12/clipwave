@@ -148,7 +148,7 @@ main {
     background: var(--surface);
     color: var(--text);
     border: 1px solid var(--border);
-    border-radius: 20px;
+    border-radius: 20px; 
     padding: 8px 12px;
     cursor: pointer;
 }
@@ -220,6 +220,20 @@ color: var(--bg);
     aside {
         display: none;
     }
+
+#menu-toggle:checked + .layout aside {
+    display: block;
+    position: fixed;
+    left: 0;
+    top: 60px;
+    width: 200px;
+    height: auto;
+    background: var(--bg, #fff);
+    z-index: 100;
+    padding: 16px;
+    box-shadow: 2px 0 10px rgba(0, 0, 0, 0.2);
+}
+
 
 .search {
     margin: 0 12px;
